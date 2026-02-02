@@ -1,0 +1,31 @@
+proyecto-base-auth/
+├── backend/ (Python Anywhere / Local)
+│   ├── app.py                # Servidor Flask y Rutas de la API
+│   ├── models.py             # Definición de la DB (SQLAlchemy)
+│   ├── auth_utils.py         # Lógica de Hash de contraseñas y JWT
+│   └── database/
+│       └── local_storage.db  # Tu SQLite para pruebas locales
+├── frontend/ (Web Assets)
+│   ├── www/
+│   │   ├── index.html        # Login / Registro (SPA)
+│   │   ├── css/
+│   │   │   └── style.css
+│   │   ├── js/
+│   │   │   ├── app.js        # Lógica de transiciones y UI
+│   │   │   └── auth.js       # Peticiones Fetch a la API
+│   │   └── assets/           # Imágenes/Iconos
+├── capacitor.config.json     # Configuración de Capacitor
+└── package.json              # Dependencias de JS <<<< ----- se crea al escribir npm init -y
+
+
+
+instalación
+mkdir backend && cd backend
+python3 -m venv venv
+source venv/bin/activate
+pip install flask flask-sqlalchemy flask-bcrypt flask-jwt-extended flask-cors
+
+
+npm init -y
+npm install @capacitor/core @capacitor/cli
+npx cap init
